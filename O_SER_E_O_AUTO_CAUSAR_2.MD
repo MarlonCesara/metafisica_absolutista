@@ -396,9 +396,21 @@ Se é puro, se deu como tal em função de si. Ao passo que se entrega inteirame
 Portanto, se afirma que o Absoluto se dá como se é, e é como se é em função de si. É agente, ativo, e consumado. É causa de si, e seu Ser é consumado como ato instaurado por si.
 Portanto, sua ação instauradora necessariamente foi direcionada ao existir, a plenitude deste existir, e a indiferenciação. Portanto, temos que, a atitude libertaria do Ser em sua instauração é plena e pura. No sentido de que, é uma força fundamentadora, e essa fundamentação é plena. 
 
+### A temporalidade do Ser como causa sui
+
+O tempo da instauração do Ser já é consumado, pois o Ser se entrega como se é, já se entrega com o tempo da consumação totalizado. Isto é, o processo de construção do Ser é interno, no sentido que não houve ação externa de instauração. O Ser é auto instaurado, sua ação sobre si mesmo é concluída de forma a se entregar como se é sem necessitar passar por nenhum processo.
+
+O tempo da instauração do Ser é um tempo que já aconteceu, isto é, a ação da instauração já está consumada. Toda ação instauradora subentende uma temporalidade, pois o instaurar acontece antes do que irá ser instaurado. No entanto, na realidade auto instaurada e que se dá como se é, o tempo de instauração é consumado de forma que apresente o seu objetivo total, ao passo que também é presente, no sentido de que é operante nessa consumação.
+
+Portanto, o Ser é tempo presente, e tempo consumado. O tempo da instauração ocorreu completamente. Está consumado e instaurou a pureza fundamental. Porém, este tempo consumado é um ato. O Ser se completa como Ser numa consumação total, porém, está consumação é operante nessa completude.
+
+Para capturar isto melhor através do intelecto, imaginemos um vazo de cerâmica que está sendo construído, e demora 1 hora para ser finalizado. Tendo o começo, o meio e o fim de seu processo de construção. Se o vazo está inteiro, quer dizer que o processe de construção foi consumado, portanto, o vazo se apresenta como se é. Desta forma, temos o ato construtor, unido ao ato final da construção. De modo que, haja o processo de construção presente, e o processo de construção consumado. O vazo foi todo construído pois se apresenta como se é, porém o vazo é causa sui, ou seja, é seu próprio produto, portanto, o vazo também é o seu próprio processo de construção. Temos, portanto, uma ação eternamente refrescante, e uma ação consumada nessa refrescancia, podemos dizer o contrário que obtemos o mesmo resultado, temos, também uma refrescancia consumada, ou uma consumação em eterna atualização, isto é, em refrescancia.
+
+O causa sui é seu produto construído, ao passo que é seu ato construtor. Isto quer dizer que a pureza é causa de si, ao passo que o seu causar de si é seu conteúdo instaurado. A pureza se entrega como se é, e se entrega como causa sui.
 
 
-O tempo da instauração de si mesmo, já é consumado, pois se entrega como se é, já se entrega com o tempo da consumação totalizado. Isto é, o processo de construção do Ser é interno, no sentido que não houve ação interna de instauração. O Ser é auto instaurado, sua ação sobre si mesmo é concluída de forma a se entregar como se é sem necessitar passar por nenhum processo.
+
+revisar
 
 A ação o é. Isto é, a ação não ocorrerá ou ocorreu em um passado que não existia o Ser, a ação é o Ser. O tempo da ação é o próprio Ser, e este tempo de ação que é o próprio Ser se define como completo. 
 
