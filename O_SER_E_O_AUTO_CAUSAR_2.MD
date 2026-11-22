@@ -406,7 +406,11 @@ Portanto, o Ser é tempo presente, e tempo consumado. O tempo da instauração o
 
 Para capturar isto melhor através do intelecto, imaginemos um vazo de cerâmica que está sendo construído, e demora 1 hora para ser finalizado. Tendo o começo, o meio e o fim de seu processo de construção. Se o vazo está inteiro, quer dizer que o processe de construção foi consumado, portanto, o vazo se apresenta como se é. Desta forma, temos o ato construtor, unido ao ato final da construção. De modo que, haja o processo de construção presente, e o processo de construção consumado. O vazo foi todo construído pois se apresenta como se é, porém o vazo é causa sui, ou seja, é seu próprio produto, portanto, o vazo também é o seu próprio processo de construção. Temos, portanto, uma ação eternamente refrescante, e uma ação consumada nessa refrescancia, podemos dizer o contrário que obtemos o mesmo resultado, temos, também uma refrescancia consumada, ou uma consumação em eterna atualização, isto é, em refrescancia.
 
-O causa sui é seu produto construído, ao passo que é seu ato construtor. Isto quer dizer que a pureza é causa de si, ao passo que o seu causar de si é seu conteúdo instaurado. A pureza se entrega como se é, e se entrega como causa sui.
+O causa sui é seu produto construído, ao passo que é seu ato construtor. Isto quer dizer que a pureza é causa de si, ao passo que o seu causar de si é seu conteúdo instaurado. A pureza se entrega como se é, e se entrega como causa sui. Ambas as situações remetem o Ser como produto final que é ao mesmo tempo sua ação construtora.
+
+O tempo da ação construtora, é bifásico. Ao passo que a ação é o próprio resultado consumado, pois o absoluto se apresenta como se é. O tempo da ação construtora é tempo presente, pois a consumação é um ato construtor. 
+
+O ato construtor é ato isoladamente, ao passo que o produto final do ato, é produto isoladamente. Ao unirmos o ato construtor, temos o instaurado finalizado, ao passo que temos o tempo presente na instauração. 
 
 
 
