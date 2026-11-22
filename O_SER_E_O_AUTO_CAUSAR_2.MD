@@ -387,6 +387,15 @@ Inicialmente, o Absoluto é inferido a partir dos princípios causais clássicos
 
 Trata-se daquilo que não pode derivar de uma causa anterior, não possui causa externa e, fundamentalmente, não carece de um motivo ou de uma razão de ser que resida fora de si mesmo. Essa autossuficiência radical garante que, na instância primordial, não exista absolutamente nada além do próprio Absoluto que o determine ou origine.
 
+É Absoluto, por não ter razão pela qual ou para qual exista como tal se não em si mesmo. Sua natureza não tem inspiração, razão ou motivo anterior se não em si mesmo. Não possui causa anterior, exterior se não a si mesmo. Portanto, define-se, Absoluto. O Absoluto é completamente causa de si. E, sendo causa de si, se apresenta como tal em função de si.
+
+O absoluto se entrega como tal, de forma que, seja algo e não um projeto de algo. Se entrega como se é, inteiramente Absoluto, e não de forma falsa ou paradoxal. O Absoluto é Absoluto e se faz absoluto por razão própria. Tendo em si, a sua própria sustentação e razão de Ser como se é, tal como o resultado final daquilo que é.
+
+Se é puro, se deu como tal em função de si. Ao passo que se entrega inteiramente, sob a condição de existir, para que porte a pureza. Uma meia existência é paradoxal, ou se existe ou não se existe. Portanto, o Absoluto, se entrega inteiro, e se entrega inteiro em função de si. Se é inteiro, se fez inteiro.
+
+Portanto, se afirma que o Absoluto se dá como se é, e é como se é em função de si. É agente, ativo, e consumado. É causa de si, e seu Ser é consumado como ato instaurado por si.
+Portanto, sua ação instauradora necessariamente foi direcionada ao existir, a plenitude deste existir, e a indiferenciação. Portanto, temos que, a atitude libertaria do Ser em sua instauração é plena e pura. No sentido de que, é uma força fundamentadora, e essa fundamentação é plena. 
+
 ### 4. A Pureza absoluta
 
 A tradição teológica frequentemente concebe a substância de uma realidade incausada em termos de uma pureza originária ou, de maneira ainda mais rigorosa, por meio da categoria do inefável. À primeira vista, o inefável apresenta-se como o horizonte ontológico mais adequado para se inferir uma existência radicalmente isenta de causas.
