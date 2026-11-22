@@ -396,6 +396,20 @@ Se é puro, se deu como tal em função de si. Ao passo que se entrega inteirame
 Portanto, se afirma que o Absoluto se dá como se é, e é como se é em função de si. É agente, ativo, e consumado. É causa de si, e seu Ser é consumado como ato instaurado por si.
 Portanto, sua ação instauradora necessariamente foi direcionada ao existir, a plenitude deste existir, e a indiferenciação. Portanto, temos que, a atitude libertaria do Ser em sua instauração é plena e pura. No sentido de que, é uma força fundamentadora, e essa fundamentação é plena. 
 
+
+
+O tempo da instauração de si mesmo, já é consumado, pois se entrega como se é, já se entrega com o tempo da consumação totalizado. Isto é, o processo de construção do Ser é interno, no sentido que não houve ação interna de instauração. O Ser é auto instaurado, sua ação sobre si mesmo é concluída de forma a se entregar como se é sem necessitar passar por nenhum processo.
+
+A ação o é. Isto é, a ação não ocorrerá ou ocorreu em um passado que não existia o Ser, a ação é o Ser. O tempo da ação é o próprio Ser, e este tempo de ação que é o próprio Ser se define como completo. 
+
+Temos, portanto, a ação instauradora e a completude desta ação. A ação, portanto viva, operante, sendo o próprio Ser consumado.
+
+Podemos comparar a ação a uma refrescancia, ao passo que a consumação é o mar instaurado. Portanto, o mar instaurado, refresca-se em si mesmo, de forma a estar sempre atualizado em sua instauração. É atualizado em todo o tempo da ação. 
+
+
+
+
+
 ### 4. A Pureza absoluta
 
 A tradição teológica frequentemente concebe a substância de uma realidade incausada em termos de uma pureza originária ou, de maneira ainda mais rigorosa, por meio da categoria do inefável. À primeira vista, o inefável apresenta-se como o horizonte ontológico mais adequado para se inferir uma existência radicalmente isenta de causas.
