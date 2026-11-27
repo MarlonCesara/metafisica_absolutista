@@ -428,6 +428,8 @@ Podemos comparar a ação a uma refrescancia, ao passo que a consumação é o m
 
 
 
+Temos, portanto, o Ser causador operante, e como causador consumado. Ao passo que é o causador de si, é a causa consumada. 
+
 
 
 ### 4. A Pureza absoluta
