@@ -4883,3 +4883,11 @@ Portanto, este tratado fala sob o corpo, agindo de forma instintiva, de forma de
 
 
 
+### 39.24. Consequências politicas do desconhecimento do desontismo
+
+Quando a humanidade desconhece a índole desontista e não conduz a humanidade ao desarmamento, que não é somente o desarmamento de bombas nucleares mas de tecnologia capaz de realizar uma dominação em massa, então, se coloca em riscos eminentes. O poderio da tecnologia, tal como o poderio de grandes quantidades de dinheiro, jamais poderia estar nas mãos de poucos. Todo o controle de grandes fortunas, de grandes empresas de tecnologia e de toda inovação cientifica e tecnológica deveria, desde já, estar nas mãos dos governos. Sob pena de que, na primeira oportunidade, o desontismo possa atuar livremente no contexto global através da obtenção de uma oportunidade, tal como o possuir de uma tecnologia inovadora em primeira mão.
+
+
+
+
+
