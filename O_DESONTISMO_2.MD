@@ -4858,3 +4858,28 @@ E se você pudesse transformar o mundo com um like? E se alguém tivesse criado 
 Essa mensagem é extremamente complexa, porém, se você não quiser ter o trabalho de entender, dê like para que ela chegue a mais pessoas e que possa ser conhecida pelo mundo inteiro.
 
 O desontista busca por um falso messias, por um imitador como tentativa de segregar a história cristã, como tentativa de mascarar o sentido da religião.
+
+
+
+
+
+
+
+
+### 39.23. Síntese
+
+
+Temos o humano à deriva de si, e ao mesmo tempo intencionado a essa deriva, intencionado ao estado de manutenção mínima, de inatividade, de declínio. O não se mover é intencional, é um direcionamento a auto anulação. É uma tentativa de negação até da liberdade. Ao passo que o não se mover é um movimento, no entanto, um movimento que não é vivo, que não foi desperto pelo próprio individuo autor da ação.
+
+Portanto, o desontista, é um indivíduo sem o propósito, sem o intuito à vida. É uma vida que veio à deriva, sem despertar, com movimentos dado pelo seu estado de vivente e não pelo reavivamento pelo Espírito.
+
+Há a deriva do corpo, que é o corpo que se permite agir segundo seu instinto mais primitivo. Isto é, o corpo age segundos os instintos como se estivesse à deriva, porém, sendo vivificado através da alma, também coage com essa ação. Portanto, a alma, no corpo, vive negando a si mesma, deixando puramente seu instintos agirem, sem se dar conta de si mesma. E isto, não é uma vida prezeirosa, pois, apesar do corpo se deixar guiar pelos seus instintos mais imediatos, leva consigo a sintomatica dessa ação. Sendo o estar a deriva um reflexo do despropósito, do intuito da auto anulação, e não um modelo de vida direcionado ao gozo realmente, o desontista sofre os efeitos do seu estado interior. Portanto, o que parece ser o corpo se deixando guiar pelos instintos e supostamente tirando o gozo disto, carrega, na verdade, o assombro por tal estado.
+
+Pois o deixar-se levar unicamente pelos instintos, para o corpo, evidencia o intento da alma para a auto anulação. Desta forma, apesar de parecer deixar-se levar pelo gozo, o corpo, através do contato com o intento da alma, passa a evitar o gozo. O deixar seguir os próprios instintos é sutilmente cerceado por uma sintomática, o corpo percebe-se sem proposito, guiado pelos seus instintos, e, tende a evitar toda forma de ação que lhe remeta ao sentido da vida.
+
+Portanto, a suporta liberdade para os instintos, é sempre acompanhada pelo assombro. O corpo, ao, supostamente, querer aproveitar os prazeres, se dá conta, de que os mesmos prazeres, remetem a alegria, ao sentido, e imediatamente é levado a uma má sensação. Portanto, o corpo, tende a nem mesmo a aproveitar os prazeres, tendem somente a manter a vida agridoce, sem sabor, sem grandes emoções, num tom de mortidão que o faz sentir-se menos agredido pela sua postura interior.
+
+Portanto, este tratado fala sob o corpo, agindo de forma instintiva, de forma desontista, porém, remete também as consequências da postura da alma sobre essa deriva do corpo. De forma que, exista a deriva do corpo, porém, também a incidência do assombro existencial sobre essa deriva.
+
+
+
