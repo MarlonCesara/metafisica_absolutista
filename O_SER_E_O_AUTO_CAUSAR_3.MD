@@ -416,9 +416,7 @@ O ato construtor é ato isoladamente, ao passo que o produto final do ato, é pr
 
 Ao compararmos o exemplo do vaso, temos que, o tempo de construção do vaso está totalmente presente, e ao mesmo tempo consumado. Isto é, o processo de formação das formas do vaso se apresenta inteiro, ao passo que se apresenta presente. Vamos considerar que o vaso está sendo feito, portanto, tem o tempo presente. E este tempo presente esta no Ser. E vamos considerar que o vaso acabou de ser feito, temos, portanto, o tempo de fazê-lo consumado, e este tempo consumado está no Ser. Temos o Ser sendo feito por si, e o Ser realizado por si. A todo tempo o Ser é causa de si, ao passo que o Ser é produto final de si, pois se apresenta tal como é, pleno e consumado.
 
-O Ser, desta forma, é ato consumado, e ato presente. Toda a consumação de seu ato, tem o ato refrescante. Poderíamos comprar o Ser a um mar temporal que está todo desaguado, porém, que em cada milimetro de agua pode mudar as rotas dessa consumação temporal. O Ser é tempo consumado, que pode se mover dentro dessa consumação. 
-
-revisar
+O Ser, desta forma, é ato consumado, e ato presente. Toda a consumação de seu ato, tem o ato refrescante. Poderíamos comparar o Ser a um mar temporal que está todo desaguado, porém, que em cada milimetro de agua pode mudar as rotas dessa consumação temporal. O Ser é tempo consumado, que pode se mover dentro dessa consumação. 
 
 A ação o é. Isto é, a ação não ocorrerá ou ocorreu em um passado que não existia o Ser, a ação é o Ser. O tempo da ação é o próprio Ser, e este tempo de ação que é o próprio Ser se define como completo. 
 
