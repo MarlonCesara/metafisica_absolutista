@@ -286,17 +286,15 @@ O desontista é simplesmente uma alma em mal-estar existencial. É o resultado q
 
 O desontista tem certa agressividade querendo mostrar auto comando, simulando o pleno uso da liberdade pelo renascimento do Espírito, sua autoritarismo é uma copia da verdadeira liberdade, do verdadeiro auto domínio. O desontista tem prazer em ser autoritário porque se sente coagido. Determinado preso em seu amago. Sente-se um seguidor de regras. Tem dificuldade em conversar com o outro de eu para outro eu. Precisa assumir uma personalidade em substituição a sua verdadeira auto consciência. Precisa fingir um eu. Usa trejeitos processuais, de funcionamento ou incorpora personagens. Não esboça seu eu vivo, sua alegria natural, esboça uma persona fictícia de si mesmo. Ao falar, não fala de si, fala de um personagem de si. Não revela sua verdade pelos olhos.
 
-O desontista não consegue interagir sem expressar seu desconforto. Não tolera pessoas alegres, que se sentem bem mediante a auto presença.
-revisar
-
-* Sente que estão lhe fazendo passar vontade. Tenta aprisionar o outro de alguma forma, e exibir-se livre, pois sente que o outro está exibindo sua alegria e liberdade.
-* Tenta coibir a alegria geral.
-* Quando conversa, não tem tranquilidade, pois a conversa subentende um eu, com pessoalidade, sentimentos, opiniões; o desontista necessita criar um eu subjetivo, incorporar um personagem na fala. E essa personagem sempre tem traços de crueldade, pois é reflexo da situação dura na qual se enquadrou.
-* O desontista tende à crueldade e tem dificuldade em controle da raiva. Pois se sente numa situação de aprisionamento interior.
-* Caso o desontista seja forçado a se enquadrar numa situação, sofre o chamado "assombro", como a sensação de ser aniquilado pela morte, ou começa a se sentir extremamente irritado como uma sensação de estar enclausurado.
-* Tende ao isolamento ao perceber que as pessoas se sentem desconfortáveis com sua reação.
-* Sente grande apavoro quando vê situações em que o outro está com tranquilidade, descanso e paz. Pois compara a seu estado e enxerga a anormalidade em si, tem sensações perturbadoras.
-* A descrição de seu conflito é: "saudade de alguém que eu gosto muito e nunca encontro", "fome interior", "sede interior".
+- O desontista não consegue interagir sem expressar seu desconforto. Não tolera pessoas alegres, que se sentem bem mediante a auto presença, que se sentem bem conscientes do aqui e do agora, que contemplam, que meditam em paz. O desontista sente que a paz do outro é uma provocação direta a seu estado, a seu intenso desontista. 
+- O desontista sente que estão tentando lhe fazer passar vontade de sentido, de paz, sente-se provocado. O desontista tenta aprisionar o outro de alguma forma, seja com atos ou palavras; ou fazer com que o outro se sinta aprisionado. 
+- O desontista tenta exibir-se livre, pois sente que o outro está exibindo sua alegria e liberdade para ele, tem a impressão que todos estão lhe mostrando o quanto são livres e ele prisioneiro de seu intento. O desontista não conhece completamente o quanto o outro sabe de seu intento. O desontista sente satisfação quando atenta contra a alegria geral.
+- Quando o desontista conversa, não tem tranquilidade, pois a conversa subentende um eu, com pessoalidade, sentimentos, opiniões; o desontista necessita criar um eu subjetivo, incorporar um personagem na fala. E essa personagem sempre tem traços de crueldade, pois é reflexo da situação dura na qual se enquadrou.
+- O desontista tende à crueldade e tem dificuldade em controle da raiva. Pois se sente numa situação de aprisionamento interior.
+- Caso o desontista seja forçado a se enquadrar numa situação, sofre o chamado "assombro", como a sensação de ser aniquilado pela morte, ou começa a se sentir extremamente irritado como uma sensação de estar enclausurado.
+- Tende ao isolamento ao perceber que as pessoas se sentem desconfortáveis com sua reação.
+- Sente grande apavoro quando vê situações em que o outro está com tranquilidade, descanso e paz. Pois compara a seu estado e enxerga a anormalidade em si, tem sensações perturbadoras.
+- A descrição de seu conflito é: "saudade de alguém que eu gosto muito e nunca encontro", "fome interior", "sede interior".
 * O indivíduo projeta um personagem altivo, que é a projeção de si num patamar de assimetria do ponto de vista material, simulando uma posição espiritual ausente no indivíduo. E neste comportamento envolve: exclusão, afastamento, silenciamento frente a pessoas que supostamente não fazem parte de algo que o indivíduo integra, seja uma posição social, a posse de um ou mais bens, o estar adentrado no contexto de um grupo social ou de uma pessoa que represente status, associação a determinada tarefa ou trabalho que o indivíduo use para valorar-se de forma representativa. Para se manter na ilusão, o indivíduo evita contato social que lhe permita se olhar de igual para igual, achatando sua posição perante as demais pessoas, o que evidencia a discrepância, a diferença de estado de espírito entre ele e as demais pessoas.
 * O indivíduo desontista tenta constantemente se provar como livre, como uma tentativa de ser livre perante a visão do outro. E o faz por meio de impor ao outro uma rotina escravista, ou impor ao outro qualquer forma de incômodo que lhe permita comparar-se sem o incômodo. Tenta provocar uma diferença de potencial física de liberdade, como restrição financeira ao outro, restrição de tempo, etc. Como tentativa de demonstrar o que sente. E pensar-se num patamar ideal. Pois usa o outro como comparação de seu estado de espírito.
 * A convivência social do desontista é de difícil desenvolvimento, pois o mesmo se sente sobrecarregado ou assombrado com a informação da ausência do seu eu, ao comparar o comportamento do outro como discrepante ao seu.
@@ -5258,3 +5256,13 @@ Trabalhar é pensar, e não um movimento fisico, exceto no esporte. Portanto, in
 
 
 A descrição do desontista, é ''isso é insuportável'', não quero sacrificar minha criança interior como se uma bruxa a desse uma maça e ela adormecesse para sempre. O desontista, em lagrimas, narra sua situação ser insuportável. Por vezes incorpora trejeitos do que julga ser seu algoz interior, como tatuagens que denotam morte, trejeitos de viloes, etc.
+
+
+
+O desontista gosta de ver a miséria, a doença, a morte, o vicio, seres humanos abandonados, a miséria, tudo isso lhe agrada, lhe causa satisfação. A comparação do flagelo, da miséria exterior lhe é conveniente para aplacar a sensação de auto suplicio, de auto abandono.
+
+O desontista, é escrevo, no sentido que de é um corpo que carrega um algo cruel, que carrega uma sombra que o provoca medo de desfrutar das coisas boas da vida, que o impede até mesmo dos pequenos vislumbres e deleites com o constante assombro. Pois, tudo que o desontista tenta tirar proveito, é assombrado com o incomodo de sua intenção pela anulação, que o alerta o tempo todo a não vislumbrar, não tirar proveito das coisas boas. O encaramento do sentido da vida, do deleite, do prazer o faz entrar em contato com o absurdo de sua auto posição.
+
+Portanto, o deleite do outro, o descanso do outro a paz do outro também incomoda profundamente o desontista, que é obrigado novamente a encarar a auto posição.
+
+
