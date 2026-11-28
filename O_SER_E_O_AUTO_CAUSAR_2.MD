@@ -389,6 +389,32 @@ Trata-se daquilo que não pode derivar de uma causa anterior, não possui causa 
 
 É Absoluto, por não ter razão pela qual ou para qual exista como tal se não em si mesmo. Sua natureza não tem inspiração, razão ou motivo anterior se não em si mesmo. Não possui causa anterior, exterior se não a si mesmo. Portanto, define-se, Absoluto. O Absoluto é completamente causa de si. E, sendo causa de si, se apresenta como tal em função de si.
 
+O incausado é Absoluto pois se dá como soberano, se não possui causa anterior ou exterior, é irrepetível, não se pode adiciona-lo nada e nem diminui-lo. Nem mesmo se pode nega-lo, pois não há alternativas no contexto absoluto. 
+
+Portanto, temos duas afirmações, o absoluto é causa irremediável de si, e se entrega tal como se é.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### A plenitude do Absoluto
+
 O absoluto se entrega como tal, de forma que, seja algo e não um projeto de algo. Se entrega como se é, inteiramente Absoluto, e não de forma falsa ou paradoxal. O Absoluto é Absoluto e se faz absoluto por razão própria. Tendo em si, a sua própria sustentação e razão de Ser como se é, tal como o resultado final daquilo que é.
 
 Se é puro, se deu como tal em função de si. Ao passo que se entrega inteiramente, sob a condição de existir, para que porte a pureza. Uma meia existência é paradoxal, ou se existe ou não se existe. Portanto, o Absoluto, se entrega inteiro, e se entrega inteiro em função de si. Se é inteiro, se fez inteiro.
