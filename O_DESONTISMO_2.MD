@@ -180,6 +180,12 @@ Portanto, se está aproveitando algum prazer, o desontista precisa distorcê-lo,
 
 Portanto, o desontismo passa a adquirir faces mais complexas quando considerado integrado à percepção do corpo sob o intuito da alma. Não é simplesmente ausentar-se do corpo, não é simplesmente deixar o instinto agir, mas é assombrar-se com tal postura, sentir-se à deriva na vida, fadado ao naufrágio.
 
+Desta forma o desontista, não é mais um corpo a deriva dos instintos, mas também está a deriva do próprio assombro causado pela percepção corpórea do desontismo. Isto é, o desontista não segue somente os prazeres da carne, mas segue os prazeres da fuga de si mesmo, aproveita a auto alienação como um refugio. Desta forma, a fuga da dor, que é o mesmo que a busca pelo prazer, se faz presente através também da fuga do assombro. O corpo, em um estado de desontismo, agrada-se mais por comportamentos de auto alienação de si mesmo e das belezas da vida do que se entregar aos prazeres físicos. 
+
+Vamos citar um exemplo prático, é comum no desontismo o indivíduo se auto sabotar ao invés de procurar relacionamentos, ou prazeres que façam sentido ao seu emocional e a seu físico tal como encontrar um relacionamento duradouro. Desta forma, o indivíduo aproveita os prazeres, somente quanto esses são comportados pela alienação na qual quer se inserir. Se degusta uma boa comida, está o fazendo porque a fome lhe corrói, não porque está tirando proveito pleno deste alimento, de forma a degustá-lo com avidez. 
+
+Portanto, o assombro, coloca um limite íngreme no deleite, desfrute, no gozo do desontista, que, ao ser obrigado a aproveitar um real prazer, se coloca numa posição de tentar desfigurar este prazer para vivencia-lo. Pois, não pode aceitar a maravilha da vida sem antes se sentir constrangido pelo seu intento interior.
+
 ### 1.3. O Perfil do Desontista Existencial: Uma Cartografia da Autoaniquilação
 
 Este capítulo se propõe a enfrentar um dos impasses psicológicos centrais da modernidade: a compreensão da psicologia por trás do fascismo, da frieza moral de certas elites econômicas e da adesão cega de massas a ideologias desumanizadoras. É necessário resposta para questões perturbadoras: o que leva figuras bilionárias a causar miséria sem demonstrar empatia? Por que existem aqueles que exploram seus semelhantes e apoiam fanaticamente causas de extrema-direita?
