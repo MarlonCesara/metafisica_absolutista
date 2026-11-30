@@ -186,6 +186,8 @@ Vamos citar um exemplo prático, é comum no desontismo o indivíduo se auto sab
 
 Portanto, o assombro, coloca um limite íngreme no deleite, desfrute, no gozo do desontista, que, ao ser obrigado a aproveitar um real prazer, se coloca numa posição de tentar desfigurar este prazer para vivencia-lo. Pois, não pode aceitar a maravilha da vida sem antes se sentir constrangido pelo seu intento interior.
 
+O corpo a deriva tem consciência de sua soltura, de seu intento contra a própria liberdade, de sua entrega ao direcionamento puramente animalesco. Desenvolve ideologias voltadas para o materialismo, pensa a vida material ser o único sentido para sua existência. Desenvolve crenças niilistas. Pensa-se somente no ambito instintivo evitando qualquer profundidade de pensamento.
+
 ### 1.3. O Perfil do Desontista Existencial: Uma Cartografia da Autoaniquilação
 
 Este capítulo se propõe a enfrentar um dos impasses psicológicos centrais da modernidade: a compreensão da psicologia por trás do fascismo, da frieza moral de certas elites econômicas e da adesão cega de massas a ideologias desumanizadoras. É necessário resposta para questões perturbadoras: o que leva figuras bilionárias a causar miséria sem demonstrar empatia? Por que existem aqueles que exploram seus semelhantes e apoiam fanaticamente causas de extrema-direita?
