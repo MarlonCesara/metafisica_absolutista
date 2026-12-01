@@ -186,7 +186,9 @@ Vamos citar um exemplo prático, é comum no desontismo o indivíduo se auto sab
 
 Portanto, o assombro, coloca um limite íngreme no deleite, desfrute, no gozo do desontista, que, ao ser obrigado a aproveitar um real prazer, se coloca numa posição de tentar desfigurar este prazer para vivencia-lo. Pois, não pode aceitar a maravilha da vida sem antes se sentir constrangido pelo seu intento interior.
 
-O corpo a deriva tem consciência de sua soltura, de seu intento contra a própria liberdade, de sua entrega ao direcionamento puramente animalesco. Desenvolve ideologias voltadas para o materialismo, pensa a vida material ser o único sentido para sua existência. Desenvolve crenças niilistas. Pensa-se somente no ambito instintivo evitando qualquer profundidade de pensamento.
+O corpo à deriva tem consciência de sua soltura, de seu intento contra a própria liberdade, de sua entrega ao direcionamento puramente animalesco. Desenvolve ideologias voltadas ao materialismo, pensa ser a vida material o único sentido de sua existência e desenvolve crenças niilistas. Pensa somente no âmbito instintivo, evitando qualquer profundidade de pensamento.
+
+Desce até o nível mais negacionista, de forma que, se lhe fosse possível ausentar-se ainda mais de si mesmo, o desontista o faria. Portanto, a entrega deliberada do corpo aos seus instintos e a decisão de autoanulação conferem ao desontista um status não de um autêntico buscador do prazer, mas de um descarregador de ódio e de alguém que foge de seu assombro existencial.
 
 ### 1.3. O Perfil do Desontista Existencial: Uma Cartografia da Autoaniquilação
 
