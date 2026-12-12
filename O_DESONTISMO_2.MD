@@ -4926,5 +4926,9 @@ Quando a humanidade desconhece a índole desontista e não conduz a humanidade a
 
 
 
+O desontista, ainda que lhe ofereça grandes quantias de dinheiro para que faça algo bom pela sociedade, o desontista nega, pois deseja o dinheiro não merecido, o desejo ganhar algo sem fazer por merecido, para alimentar sua auto estima já denegrida por sua posição contrária a si mesma. Então, a perseguição desenfreada por dinheiro, nega a real demanda pelo trabalho que o faça merecer tal dinheiro. Se for merecido, se o desontista gera um real valor para a sociedade, este dinheiro não o sacia, pois deseja o dinheiro de estima, o dinheiro que vem de considera-lo um deus, de adorna-lo, vangloria-lo, para preencher sua estima malograda por si mesmo. O desontista quer ser tratado como um rei, quer ter servos e não quer servir. 
 
+
+
+O intento do desontista ao render-se aos instintos, se manifesta como um ódio obsessivo, ao passo que se apresenta como uma grande apatia. 
 
