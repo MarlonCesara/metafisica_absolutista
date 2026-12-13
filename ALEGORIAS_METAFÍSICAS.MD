@@ -932,6 +932,19 @@ Em determinados momentos, o homem percebia, em seu delírio, indícios de que ne
 
 O corpo já não sabia se o pior sofrimento era a perda total da sanidade, a dor que lhe corria por dentro ou o terror da auto visão. O corpo flamejante clamava por vida, tinha sede do seu próprio espírito, queria ver a sua própria luz. Somente isso lhe livraria de tamanho sofrimento, insanidade e terror. Um segundo apenas naquela situação parecia uma infinitude. A dor, ali, é simplesmente inarrável.
 
+
+**3. A alma vagante que procura pelo sofrimento**
+
+A alma, ao perder a si mesma, e ao ganhar novamente a possibilidade de um corpo, usa-o como recurso de perdição, pois sua intenção é findar-se ate o limite, isto é, atingir sua paralisia ao limite. Portanto, com a posse do corpo, ainda o mantendo em queda, em um aprisionamento, tem seu corpo com uma alma colapsada, com uma alma que usou todos os recursos em direção a perdição, aqueles que transpassam a própria possibilidade do corpo humano, e alcança as possibilidades da alma desencarnada, e, até mesmo além disso, para a alma como mentor de um corpo.
+
+E o produto disto é um corpo que não identifica mais a própria alma, mas que foi criado para conte-la. O corpo, então, busca o máximo potencial de auto flagelo, o máximo sofrimento psicológico, emocional, físico e moral, afim de se esconder da auto perda. 
+
+Desta forma, há diferentes localizações, companhias, sofrimentos e desígnios que a alma busca para esconder-se de sua perdição. Tais designíos, longe de parecerem sofrimento para alma, aparecem como forma de tentativa de alivio do terror interior. 
+
+E, inicia-se então, a descrição exterior do inferno, a descrição das torturas que a alma busca, dos males morais, das situações e dos lugares tormentosos que cada alma busca, de forma diferente, para tentar se esquivar do absurdo interior, da ausência de si mesma. Está busca é um instinto imediato do corpo que não localiza sua força guia, seu mentor, sua própria alma. É o vagar do corpo vazio que busca o ápice do sofrimento para esconder-se daquilo que não pode se esconder, e que só é mascarado através de um sofrimento inequívoco. 
+
+
+
 **3. O Segundo Encontro com a Besta: A Queda da Mulher Rancorosa**
 Na entrada do inferno, uma criatura aguardava, paciente e imóvel. Seus chifres retorcidos como raízes secas, o nariz recurvado para o alto, o corpo esguio e demarcado por sombras que pareciam vibrar. Quando uma mulher se aproximou, a voz da besta saiu, rouca e melíflua:
 
@@ -1031,6 +1044,10 @@ Seu coração se foi, sem dizer que voltava, ali a esperança era necessaria.
 Adão e eva, é uma projeção ontológica, não tem uma vida em si, mas para o projetor. De forma que, eram livres para o projetor, não em si mesmas. Quando a forma projetada tende a tomar consciência de si mesma, em ser em si, e não somente para o projetor, a projeção é desfeita, de forma que haja a quebra da ilusão. A projeção é quebrada quando sua forma projetada exige sua autenticidade. Portanto, a manutenção da projeção torna-se ilógica. Quando Adão e eva quiseram conhecer a liberdade, que é o bem e o mal imediatamente morreram, pois houve a quebra da ilusão. 
 
 Quando os anjos questionam sua ordem, são definidos pela sua ordem, não pela liberdade autentica, ao questionarem a ordem, desfazem a ilusão. Portanto, segundo a projeção, o recorrer da desobediência por parte dos anjos, resulta no declínio angélica. Pois, o anjo ao requer sua liberdade para o mal, tem sua existência desconfigurada. Os anjos são visoes materiais, adão e eva são visoes materiais. Que se desfazem ao requerer para si a autencidade.
+
+Os anjos, portanto, não tem liberdade. 
+
+Quando Jesus diz que seremos como os anjos e não nos casaremos, institui uma proibição, não uma declaração definitiva de não liberdade. Diz que, seremos obedientes. Isto provoca uma sensação de proibição relacional entre almas. Um sentido proibido ao ato relacional e a seus efeitos.
 
 
 
