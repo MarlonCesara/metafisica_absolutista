@@ -4932,3 +4932,6 @@ O desontista, ainda que lhe ofereça grandes quantias de dinheiro para que faça
 
 O intento do desontista ao render-se aos instintos, se manifesta como um ódio obsessivo, ao passo que se apresenta como uma grande apatia. 
 
+
+
+Uma das maiores dores do desontista é a conformidade alheia ao seu conflito e o desconhecimento sobre o mesmo, é a ignorância sobre o assunto partida das pessoas. Julga um absurdo ninguém tenta-lo convencer-lhe à desistência de seu intento. Julga não consolador, ninguém tentar-lhe transmitir uma razão, um sentido para si, para se auto acolher. Porém, a indiferença, faz com que a ausência de sentido seja confirmação, faz com que o desontista se auto afirma correto já que ninguém faz questão dele, considera uma afirmação ao seu intento a falta de percecpção alheia e a falta de evangelização do outro.
